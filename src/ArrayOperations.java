@@ -24,7 +24,7 @@ public class ArrayOperations {
         System.out.println("Second Lowest Number: " + secondLowest);
         System.out.println("Second Highest Number: " + secondHighest);
     }
-
+    // Bubble Sort Logic
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
